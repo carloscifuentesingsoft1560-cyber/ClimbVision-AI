@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables privadas
+.env
+.env.*
+*.pem
+*.key
+
+# Modelos y pesos
+*.pt
+*.pth
+*.onnx
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Resultados y carpetas temporales
+runs/
+outputs/
+results/
+temp/
+cache/
+
+# Datasets
+datasets/
+data/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
